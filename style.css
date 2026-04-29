@@ -1,0 +1,22 @@
+body{
+    padding: 20px;
+    font-family: sans-serif;
+}
+input {
+    padding: 5px;
+    margin-bottom: 10px;
+}
+button{
+    cursor: pointer;
+    background: #007bff;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    margin-bottom: 10px;
+}
+li{
+    margin-top: 5px;
+    background: #eee;
+    padding: 5px;
+    list-style: none;
+}
